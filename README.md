@@ -6,22 +6,16 @@
 ### Projects I used to work on:
 <a href = "https://pulsefire.xyz"> PulseFire </a> <br>
 <a href = "https://www.lethality.io"> Lethality </a> <br>
-<a href = "https://inertia.uno"> inertia.uno </a> <br>
-<a href = "https://penguware.xyz/"> penguware revival </a> <br>
-<a href = "https://s1lentnight.com/"> s1lentnight </a> <br>
 <a href = "https://cartelcheats.com/"> CartelCheats </a> <br>
 
 
 ### Languages I know:
 	C++
-	HTML *Basics*
+	Rust *Basics*
 	Java *Basics*
-	C#
-	Python *Basics*
-	Assembly *Basics*
 	
 ### Socials:
-<a href = "https://www.youtube.com/channel/UCIfT4nxWaqUlU7IiYj5NYDA"> Youtube </a>
+<a href = "https://www.youtube.com/@Classic1336"> Youtube </a>
 	
 ### About me:
 	Hello, My name is Tyler, I go by the alias "Classic1337" for unknown reasons if im honest,
