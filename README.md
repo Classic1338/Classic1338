@@ -7,12 +7,11 @@
 <a href = "https://pulsefire.xyz"> PulseFire </a> <br>
 <a href = "https://www.lethality.io"> Lethality </a> <br>
 <a href = "https://cartelcheats.com/"> CartelCheats </a> <br>
+<a href = "https://tsukimi.lol/"> Tsukimi </a> <br>
 
 
 ### Languages I know:
 	C++
-	Rust *Basics*
-	Java *Basics*
 	
 ### Socials:
 <a href = "https://www.youtube.com/@Classic1336"> Youtube </a>
